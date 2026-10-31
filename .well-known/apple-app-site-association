@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["JY78Q2B2XM.com.shogunsolutions.embark"],
+        "components": [{ "/": "/r/*" }]
+      }
+    ]
+  }
+}
