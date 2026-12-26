@@ -4,16 +4,28 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A shared route on Embark</title>
+<meta name="description" content="Someone shared a road trip with you. Open it in Embark to see the stops and drive it.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="A shared route on Embark">
+<meta property="og:description" content="Someone shared a road trip with you. Open it in Embark to see the stops and drive it.">
+<meta property="og:image" content="https://andyofshogun.github.io/embark-legal/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/embark-legal/icon.png">
+<link rel="apple-touch-icon" href="/embark-legal/icon.png">
 <style>
-  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; box-sizing: border-box;
+  body { margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: 24px; box-sizing: border-box;
          font: 17px/1.5 -apple-system, system-ui, sans-serif; color: #fff; text-align: center;
-         background: radial-gradient(circle at top, #6b2e08, #000 70%); }
+         background: #000 no-repeat radial-gradient(circle at top, #6b2e08, #572507 14%, #3a1904 28%, #1f0d02 42%, #0c0501 55%, #030100 66%, #000 80%); }
   main { max-width: 26em; }
   h1 { font-size: 2em; margin: 0 0 .25em; }
   p { color: #ddd; }
+  p a { display: inline-block; padding: 9px 0; color: #f26b1d; }
   a.button { display: inline-block; margin-top: 1em; padding: .8em 1.8em; border-radius: 999px;
-             background: #F26B1D; color: #fff; font-weight: 600; text-decoration: none; }
-  [hidden] { display: none; }
+             background: #cd4d09; color: #fff; font-weight: 600; text-decoration: none; }
+  a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  [hidden] { display: none !important; }
 </style>
 </head>
 <body>
@@ -21,7 +33,7 @@
   <h1>Embark</h1>
   <p id="message">Someone shared a road trip with you. Open it in Embark to see the stops and drive it.</p>
   <a class="button" id="open" href="#" hidden>Open in Embark</a>
-  <p>Don't have the app yet? Embark is coming soon to the App Store.</p>
+  <p>Don't have the app yet? <a href="https://apps.apple.com/gb/app/embark-drive-together/id6828295077">Get Embark on the App Store</a></p>
 </main>
 <script>
   // Only a well-formed id ever reaches the link.
